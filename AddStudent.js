@@ -53,7 +53,12 @@ export default function AddStudent({ navigation }) {
 
             <View>
                 <Button
-                    title="Submit" onPress={handleSubmit} />
+                    title="Submit"
+                    onPress={() => {
+                        handleSubmit();
+                        navigation.navigate('Confirmation');
+                    }}
+                />
             </View>
 
         </View>
